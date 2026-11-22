@@ -16,6 +16,8 @@ If you are flying blind without AI attribution capture, you are fundamentally mi
 
 **October 2026 update (Module 15):** The Anti-Shotgun Protocol and JSON Changelog Schema (`seo_changelog.json`) derived from Ćorluka's 9,249-document SEO Meta Study (The Edward Show Ep. 1191/1207; Zenodo DOI: 10.5281/zenodo.22768160) — single-variable isolation, paired control groups, mandatory 90-day review gate, and server-log/referral-first AEO/GEO crawler verification.
 
+**November 2026 update (Modules 5, 9, 16):** Commercial Progression & SparkToro zero-click macro context (§5.10.2), 10-source AI citation cluster & `OAI-SearchBot`/`ChatGPT-User`/`PerplexityBot` server-log correlation (§5.12D), behavioral drop-off proxy & per-owner GSC property hygiene (§9.9), and Nov 10 Core Update forensic failure tags plus pre-rollout competitor DOM diffing (§16.2A–§16.3).
+
 **The Solution:** The `kirby-seo-telemetry` skill installs the architecture required to capture RAG/LLM mentions, analyze deep Google Search Console (GSC) telemetry, and build conversational ad safeguards. Your AI agent will use these blueprints to fortify your tracking and defend against user pogo-sticking.
 
 ## 🪄 The Magic Prompt

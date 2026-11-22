@@ -174,6 +174,11 @@ The operationally sound alternative is **topic-cluster visibility tracking**:
 - [ ] Flag any bucket with declining or flat % visibility for content depth audit.
 - [ ] Do not treat individual prompt rankings as primary KPIs — track bucket-level trend only.
 
+#### 5.10.2 Commercial Progression Attribution & Zero-Click Macro Context
+
+- **Commercial Progression Attribution (`Attribute / Service Page` Granularity — Videos 01 & 06):** Track GSC clicks, impressions, qualified CTA clicks, and CRM conversions **per individual commercial service/attribute page**, never blended into sitewide or TOFU blog vanity totals. Evaluate every optimization on whether revenue-bearing service pages progressed commercially ([`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md) Module 3 §3.2).
+- **2026 Zero-Click Macro Context (`SparkToro`, directional, single-source — non-target reference):** Contextualize raw session declines against SparkToro's reported benchmark shift from `~60%` (2024) to `~68%` (2026) US zero-click Google searches as ChatGPT and answer engines absorb informational queries; treat this purely as macro interpretation context alongside share-of-citation and branded progression metrics, not as a prompt-level CTR target.
+
 ---
 
 ### **5.5.1 The "Zero-Reading Visual Satiation" Law & Dual-CTA Skimmer Layout**
@@ -362,8 +367,8 @@ Vague editorial feedback (*"make this sound more authentic"*) results in iterati
 │ FIRST-PARTY TELEMETRY DEFENSE (MANDATORY):             │
 │ • Sever reliance on fragile 3rd-party SERP scrapers    │
 │ • Ingest raw edge/server logs (Cloudflare / NGINX)     │
-│ • Isolate test microsites as unlinked sensory nodes    │
-│ • Air-gap GSC accounts to prevent portfolio footprint  │
+│ • Verify each entity under its real owner's GSC      │
+│   property (no burner accounts/proxies or omissions)  │
 └────────────────────────────────────────────────────────┘
 ```
 
@@ -389,23 +394,22 @@ The official Google justification cites "mitigating scraping abuse." The underly
 While Google Search Console provides un-obfuscated first-party search impressions, clicks, and average position data directly from Google's internal logs, using GSC across large multi-site or programmatic testing portfolios introduces fatal network footprint risks:
 * **Administrative Graph Clustering:** Verifying multiple experimental microsites, programmatic test domains, or affiliate assets within a single Google Account or shared GSC property cluster exposes the entire portfolio to Google's entity and ownership mapping algorithms.
 * **Algorithmic Contagion:** If an experimental site triggers a manual action (Scaled Content Abuse) or an algorithmic demotion (HCU / NavBoost suppression), that negative quality score can cross-contaminate other domains managed under the same administrative profile.
-* **GSC Air-Gapping Protocol:**
-  1. For critical corporate money sites, utilize dedicated, clean Google accounts with no connection to secondary experimental domains.
-  2. For experimental test microsites, lead-gen networks, or programmatic staging nodes, **strictly omit Google Search Console integration** or deploy completely air-gapped burner accounts via isolated residential proxies.
+* **GSC Ownership Hygiene Protocol:**
+  1. For each real business, client, or independent corporate entity, use its own owner-verified Google account and dedicated Search Console property (granting delegated practitioner access rather than mixing unrelated client domains in one admin workspace); never use burner accounts, residential proxies, or omitted Search Console verification to disguise common ownership ([`kirby-seo-deployment`](../../kirby-seo-deployment/SKILL.md) Module 7 §7.3).
+  2. Keep unowned scratch/test labs out of production money-site Search Console properties (relying on server/edge log ingestion below without attempting ownership evasion).
 
-#### E. The First-Party Telemetry Moat & Isolated Sensor Networks
-The durable solution to SERP opacity and rank-tracking fragility is replacing external scraping dependency with **proprietary first-party telemetry**:
-* **Distributed Microsite Sensor Networks:** Treat every domain in a multi-site portfolio as an isolated empirical sensor. Rather than tracking ranking fluctuations via commercial SERP scrapers, measure true visibility through inbound traffic patterns, organic query referrals, and conversion telemetry across diverse niche verticals.
+#### E. The First-Party Telemetry Moat & Entity-Isolated Sensor Networks
+Pair first-party edge/server log ingestion with properly verified, per-owner Search Console properties across independent entities:
+* **Per-Entity Microsite Telemetry Isolation:** Measure each genuine standalone entity or business microsite under its real owner's verified property and first-party logs across niche verticals — never to conceal common operator ownership ([`kirby-seo-deployment`](../../kirby-seo-deployment/SKILL.md) Module 7 §7.3).
 * **Edge & Server Log Ingestion:** Ingest raw HTTP access logs from edge infrastructure (Cloudflare Logpush, NGINX access logs, AWS CloudFront) into an internal database. Track organic landing page paths, referrer headers, client IP geography, and bot vs. human visit distribution directly.
-* **Custom Analytics Dashboards:** Build an internal API and dashboard consolidating real-time first-party server telemetry. This creates a proprietary competitive data moat—revealing what ranks, converts, and decays across dozens of live markets—that Google's SERP obfuscation cannot blind.
+* **Custom Analytics Dashboards:** Build an internal API and dashboard consolidating real-time first-party server telemetry. This creates a proprietary comparative data moat—revealing what ranks, converts, and decays across markets without blind spots.
 
 **Black Box SERP Defense & First-Party Telemetry Checklist**
-- [ ] Audit all active rank tracking subscriptions for data latency and API price spikes driven by Go-To redirect resolution.
-- [ ] Audit Google Search Console accounts across multi-site portfolios; immediately air-gap experimental microsites into segregated accounts.
-- [ ] Remove Google Search Console verification from high-risk programmatic test domains to eliminate ownership clustering footprints.
+- [ ] Audit active rank-tracking subscriptions for data latency and API price spikes.
+- [ ] Review Search Console properties to ensure unrelated client or independent entities use separate owner-verified accounts with delegated access per [`kirby-seo-deployment`](../../kirby-seo-deployment/SKILL.md) Module 7 §7.3.
+- [ ] Exclude experimental scratch-test labs from production money-site Search Console properties.
 - [ ] Configure edge-level access log ingestion (Cloudflare / NGINX) to capture raw inbound organic entry paths and referrer telemetry.
 - [ ] Establish an internal telemetry database to monitor real traffic yield and keyword performance independently of third-party SERP scrapers.
-- [ ] Treat portfolio domains as discrete experimental sensors, capturing proprietary ranking patterns across local and vertical markets.
 
 ---
 
@@ -437,6 +441,9 @@ Unlike third-party prompt-scraping tools that evaluate a tiny sample of syntheti
 - [ ] Review the "AI Performance" tab monthly for Total Citations, Average Pages Cited, and Query distribution.
 - [ ] Identify pages experiencing declining citation velocity and schedule 30-day freshness updates (§2.3).
 - [ ] Cross-reference top-performing citation URLs with local conversion funnels to ensure commercial CTAs are fully optimized.
+
+#### D. 10-Source Citation Cluster & Server-Log Correlation (§5.12D — Videos 04 & 11 `eEQP8D3R7i4` / `Af9rvlVPQCQ`, directional, single-source)
+* Pair Bing AI Performance exports with weekly `3–5×` multi-run (Module 9 §9.6) `ChatGPT vs. Perplexity vs. Google AI Mode` 10-source citation cluster audits (logging exact third-party listicles/domains dominating citations per topic) and correlate overall GSC impression/position shifts (AI Overviews are aggregated with organic impressions per intro above — apply §5.14A AI-feature reporting filters where available) with raw server/WAF bot-fetch logs (`OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`).
 
 ---
 

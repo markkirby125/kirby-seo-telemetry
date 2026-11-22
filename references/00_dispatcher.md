@@ -3,18 +3,18 @@
 This skill handles Attribution Tracking & Conversational Ad Architectures.
 
 ## 📚 Module Index
-- **Module 5: Attribution Tracking & Conversational Ad Architectures (incl. §5.16 AEO Attribution Fog & Citation Surge Sensor Network)** -> Read `./module_5_attribution_tracking_conversational_ad_architectures.md`
+- **Module 5: Attribution Tracking & Conversational Ad Architectures (incl. §5.10 Topic-Bucket Standard & §5.10.1 Audit Fleet, §5.10.2 Commercial Progression & SparkToro zero-click baseline, §5.12 Bing Webmaster AI Performance & §5.12D 10-source AI citation cluster tracking + GSC/server-log correlation, and §5.16 AEO Attribution Fog & Citation Surge Sensor Network)** -> Read `./module_5_attribution_tracking_conversational_ad_architectures.md`
 - **Module 6: The AI Behavioral Decay Mechanism (Pogo-Sticking at Scale)** -> Read `./module_6_ai_behavioral_decay_pogo_sticking.md`
 - **Module 7: Reddit Modifier Zero-Volume GSC Harvesting & First-Party IP Flywheel (§7.4)** -> Read `./module_7_reddit_modifier_zero_volume_gsc_harvesting.md`
 - **Module 8: GSC Coverage Hygiene & Template Fail-Rate Slope** -> Read `./module_8_gsc_coverage_hygiene_template_fail_rate.md`
-- **Module 9: Query Augmentation Telemetry & The Self-Optimizing Snippet Loop (incl. §9.6 bucket-visibility reallocation, §9.7 voice-of-customer sales-call harvesting for BOFU conversational FAQs, §9.8 72h dynamic PAA engine)** -> Read `./module_9_query_augmentation_telemetry_self_optimization_loop.md`
+- **Module 9: Query Augmentation Telemetry & The Self-Optimizing Snippet Loop (incl. §9.6 bucket-visibility reallocation, §9.7 voice-of-customer sales-call harvesting for BOFU conversational FAQs, §9.8 72h dynamic PAA engine, and §9.9 NavBoost drop-off proxy + per-owner GSC property hygiene)** -> Read `./module_9_query_augmentation_telemetry_self_optimization_loop.md`
 - **Module 10: Local GBP Drift Detection & Speed-to-Lead Telemetry (Mike Martin & Edward Sturm Ep. 1172, incl. §10.5 Branded Search vs. Backlink Ratio & Bare `[Brand Name]` SERP Slot / Homonym Audit)** -> Read `./module_10_local_gbp_drift_speed_to_lead_telemetry.md`
 - **Module 11: Spam Update Audit & GSC Differentiation-Deficit Triage (Sept 24, 2026 Spam Update)** -> Read `./module_11_spam_update_audit_gsc_triage.md`
 - **Module 12: Pipeline Stall Telemetry — Sequential Delay Threshold Triggers (Google Illyes Oct 2026)** -> Read `./module_12_pipeline_stall_threshold_telemetry.md`
 - **Module 13: Ads vs. Organic Brand-Search Cannibalization Telemetry** -> Read `./module_13_ads_organic_brand_cannibalization.md`
 - **Module 14: GBP Enforcement Status, Review Freeze & Reply Quarantine Telemetry (Whitespark E41/E46/E28 & Caleb Ulku)** -> Read `./module_14_gbp_enforcement_status_and_reply_quarantine_telemetry.md`
 - **Module 15: Isolated SEO Changelog Protocol & Empirical Verification Telemetry (The SEO Meta Study / Ep. 1191/1207)** -> Read `./module_15_isolated_seo_changelog_protocol.md`
-- **Module 16: Core Update Rollout Window & Mid-Rollout Competitor Outlier Forensics (Nov 10, 2026 Core Update)** -> Read `./module_16_core_update_rollout_window_and_outlier_forensics.md`
+- **Module 16: Core Update Rollout Window & Mid-Rollout Competitor Outlier Forensics (Nov 10, 2026 Core Update; includes 5 Failure Diagnostic Tags & pre-Nov-10 baseline DOM diffing)** -> Read `./module_16_core_update_rollout_window_and_outlier_forensics.md`
 
 ## When to Use
 - You are analyzing Google Search Console (GSC) telemetry or AI attribution.
