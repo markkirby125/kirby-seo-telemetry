@@ -2,8 +2,8 @@
 
 *Source: Nico | AI Ranking — Sept 24, 2026 Google Spam Update audit protocol (routing companion to `../../kirby-local-seo/SKILL.md` Module 7)*
 
-### **11.1 Classification Principle**
-A location page stuck in `Crawled - currently not indexed` after a spam update is showing a **differentiation deficit, not an indexing bug**. Google crawled it, rendered it, and declined to index it because it shares >50% substance with sibling pages. This module measures and isolates the drop; the remediation (Gate 0 pruning, substance rewrites, evidence vectors) executes in `../../kirby-local-seo/SKILL.md` Module 7. Do not resubmit-spam or buy indexing services for pages in this state.
+### **11.1 Classification Principle & 8-Word Shingle Threshold**
+A location page stuck in `Crawled - currently not indexed` after a spam update is showing a **differentiation deficit, not an indexing bug**. Google crawled it, rendered it, and silently deduplicated/declined to index it because it fails the **8-word shingle post-strip floor (`>=60%` unique substance AND `<25%` 8-word shingle overlap** after stripping nav, footer, and forms; `<15–20%` unique = imminent collapse risk; note the **AI paraphrase paradox** where `5%` raw overlap still fails semantically if claims/structure repeat; `kb_get("seo.local.location_pages_and_shingling")`). Run the **5-minute collapse check** (search `[service] + [largest city]` in incognito — if the homepage ranks and the city page is absent from the top 30, Google has collapsed it). This module measures and isolates the drop; remediation (Gate 0 pruning, substance rewrites, evidence vectors, and **60d post-index 3-branch triage** — never `noindex`) executes in `../../kirby-local-seo/SKILL.md` Module 7. Do not resubmit-spam or buy indexing services for pages in this state.
 
 ### **11.2 The 7-Phase Spam Update Audit Protocol**
 Run all seven phases in order. Phases 1–4 establish facts; Phase 5 scores damage; Phases 6–7 gate the fix.
@@ -25,8 +25,9 @@ Run all seven phases in order. Phases 1–4 establish facts; Phase 5 scores dama
 
 ### **11.4 Post-Fix Verification Loop**
 After remediation and re-requesting indexing (GSC URL Inspection, only for pages now passing Rules 1–7):
-*   Track the page through `Crawled - currently not indexed` → `Indexed` transitions weekly for 6 weeks.
-*   A page that returns to Crawled-not-indexed after two clean re-requests still fails substance variance — send it back to Phase 5, do not resubmit again.
+*   Track the page through `Crawled - currently not indexed` → `Indexed` transitions weekly for 6 weeks. Before issuing a `301` slug reset on a valuable `Crawled - currently not indexed` URL, test a **copy-only practitioner rewrite** (freeze URL, internal links, and schema; monitor 14–28d for recovery; `kb_get("seo.technical.indexation_and_architecture")`).
+*   At **60 days post-index** (measured from index date, not upload), classify surviving location pages into the **3-Branch Triage** (never `noindex`): (1) `0 impressions` -> `301` to `/areas/` hub if inbound links exist, else `410 Gone`; (2) `Discovered - currently not indexed` -> audit crawl/TTFB (`<600ms`, target `<90ms`)/slug; (3) `Impressions > 0, 0 clicks` -> keep and route to title/snippet CTR loop.
+*   A page that returns to Crawled-not-indexed after two clean re-requests still fails `>=60%` unique / `<25%` 8-word shingle variance — send it back to Phase 5, do not resubmit again.
 *   Record baseline-vs-recovered impressions per URL folder in the telemetry sheet; this becomes the pre/post reference for the next core update.
 
 ### **11.5 Routing Map**
