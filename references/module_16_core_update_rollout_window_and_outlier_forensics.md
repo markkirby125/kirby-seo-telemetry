@@ -32,6 +32,21 @@ While the rollout is active: **log, do not remediate.**
   - **Monthly Green/Red Scorecard:** Run clean (logged-out/incognito) ChatGPT + Gemini prompt *"What is [Brand] vs [Competitor A] and [Competitor B] known for?"* and track a monthly **Green** (attributes winning recommendations) vs. **Red** (negative/missing attributes to eliminate) scorecard.
   - **`3–5×` Stochastic Trust Fan-Out:** Execute `3–5×` clean runs of *"Is [Brand] legit?"*, *"Is [Brand] trustworthy?"*, and *"[Brand] reviews complaints"*; inspect every fan-out source cited (up to ~30 sources including Companies House and scam checkers) and flag dissolved entities, conflicting incorporation dates, or stale addresses for reconciliation.
 
+### **16.2B Anti-Silo 4-Pillar Triage, Citation-vs-Sentiment Rule & Tool-Free Fan-Out Extraction**
+
+*Ground truth: `kb_get("seo.ai_search.offpage_topical_map")` (Kasra Dash Dec 2026; directional, single-source unless cited separately).*
+
+* **4-Pillar Cross-Discipline Triage Gate (Anti-Silo Diagnosis Bias):** Google deploys frequent ongoing search updates (historically averaging thousands per year across Google's own Search quality reports), and specialist SEOs often misdiagnose drops through their own discipline (technical SEOs blame crawl/CWV, link builders prescribe links). Before emitting any post-settlement remediation plan, evaluate all **4 pillars** equally:
+  1. **Technical / Crawl & Indexation** (GSC coverage, canonicals, unintended `noindex`, CWV red/amber blockers).
+  2. **Backlinks / Referring Authority** (referring-domain velocity, link quality, toxic footprints).
+  3. **On-Page Commercial Depth** (BOFU intent match, proof assets, `OFF_TOPIC_DILUTION` / `MASS_LOCATION` drag).
+  4. **Off-Page Entity Corroboration** (Layer-2 independent consensus, review sentiment, registry parity per `../../kirby-off-page-seo/SKILL.md` Module 16 §16.8).
+* **Citation-Count vs. Sentiment Line-by-Line Rule (`71/100` UK Plumbing — directional, single-source observation, Dec 2026):** Aggregate AI visibility scores can mask commercial disqualifiers — in one observed UK plumbing audit, a firm scoring **`71/100`** (cited in 9 of 10 sampled prompts) still missed accredited/Gas Safe prompts and had `"high prices"` surfaced from reviews. Read every sampled AI response **line-by-line** to log omissions, negative caveats, and accreditation drops rather than relying solely on percentage visibility dashboards.
+* **Tool-Free ChatGPT DevTools `/c/` Network Extraction *(undocumented, manual-only, UI-dependent — liable to break)*:** When paid fan-out or SERP APIs are unavailable, you can manually inspect ChatGPT web-search fan-out queries in a clean session:
+  1. Open Chrome DevTools (`Inspect`) on the ChatGPT response tab and copy the `/c/<conversation-id>` ID from the URL.
+  2. Open the **Network** tab, filter requests by that conversation ID, and refresh the page.
+  3. Open the matching conversation payload's **Response** tab and search for `"queries"` to inspect the search fan-out strings executed by the model. **Privacy guardrail:** Never share, commit, or paste raw DevTools response payloads into reports or tools — they may contain account identifiers, tokens, or private conversation data.
+
 ### **16.3 Mid-Rollout Competitor Outlier Forensics (Ahrefs)**
 Purpose: understand what a surging competitor changed. Read-only; produces hypotheses, not actions.
 1.  **Outlier detection (excluding directories/aggregators).** Ahrefs Keywords Explorer → *Position History* for the commercial target terms. Isolate genuine SMB/direct-competitor URLs that rose immediately after the active rollout start date while the rest of the SERP stayed flat, **explicitly excluding third-party directories and aggregators (e.g., Yelp, Angi, HomeAdvisor, Trustpilot, Reddit)** whose domain-level authority swings during core updates distort page-level SMB comparisons (preserve this exclusion and track multi-aggregator SERP takeovers separately under **Aggregator SERP Displacement** — defined as category SERPs where directories/aggregators displace direct-service SMB results rather than SMB-vs-SMB shifts — so they never contaminate direct-competitor outlier baselines).

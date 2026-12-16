@@ -11,10 +11,10 @@ This skill handles Attribution Tracking & Conversational Ad Architectures.
 - **Module 10: Local GBP Drift Detection & Speed-to-Lead Telemetry (Mike Martin & Edward Sturm Ep. 1172, incl. §10.5 Branded Search vs. Backlink Ratio & Bare `[Brand Name]` SERP Slot / Homonym Audit)** -> Read `./module_10_local_gbp_drift_speed_to_lead_telemetry.md`
 - **Module 11: Spam Update Audit & GSC Differentiation-Deficit Triage (Sept 24, 2026 Spam Update)** -> Read `./module_11_spam_update_audit_gsc_triage.md`
 - **Module 12: Pipeline Stall Telemetry — Sequential Delay Threshold Triggers (Google Illyes Oct 2026)** -> Read `./module_12_pipeline_stall_threshold_telemetry.md`
-- **Module 13: Ads vs. Organic Brand-Search Cannibalization Telemetry** -> Read `./module_13_ads_organic_brand_cannibalization.md`
+- **Module 13: Ads vs. Organic Brand-Search Cannibalization Telemetry (incl. Branded PPC AI-Attribution Leak)** -> Read `./module_13_ads_organic_brand_cannibalization.md`
 - **Module 14: GBP Enforcement Status, Review Freeze & Reply Quarantine Telemetry (Whitespark E41/E46/E28 & Caleb Ulku)** -> Read `./module_14_gbp_enforcement_status_and_reply_quarantine_telemetry.md`
 - **Module 15: Isolated SEO Changelog Protocol & Empirical Verification Telemetry (The SEO Meta Study / Ep. 1191/1207)** -> Read `./module_15_isolated_seo_changelog_protocol.md`
-- **Module 16: Core Update Rollout Window, Dec 2026 Entity Forensics & Mid-Rollout Competitor Outlier Analysis (live `status.search.google.com` freeze check; 4-part binary exclusion, Green/Red Scorecard, 3–5× Stochastic Trust Fan-Out, 5 Failure Diagnostic Tags & pre-rollout baseline DOM diffing)** -> Read `./module_16_core_update_rollout_window_and_outlier_forensics.md`
+- **Module 16: Core Update Rollout Window, Dec 2026 Entity Forensics & Mid-Rollout Competitor Outlier Analysis (live `status.search.google.com` freeze check; 4-part binary exclusion, Green/Red Scorecard, 3–5× Stochastic Trust Fan-Out, 5 Failure Diagnostic Tags, 4-Pillar Anti-Silo Triage, Line-by-Line Sentiment Rule, Tool-Free ChatGPT `/c/` Extraction §16.2B & pre-rollout baseline DOM diffing)** -> Read `./module_16_core_update_rollout_window_and_outlier_forensics.md`
 - **Module 17: Microsoft Clarity Behavioral SEO-to-CRO Telemetry (Edward Sturm & Josh Silverbauer, Ep. 1,219)** -> Read `./module_17_clarity_behavioral_cro_telemetry.md`
 
 ## When to Use
@@ -49,4 +49,5 @@ Pull live rules via `agent-kb` MCP before diverging from defaults:
 - `kb_get("seo.onpage.geo_and_ctr")` — PAA-under-#1 pogo-sticking diagnostic and 2-min 13-month NavBoost SERP centerpiece check.
 - `kb_get("seo.technical.indexation_and_architecture")` — GSC indexation ratio (`>=90%`/`<=60%`), `>=50%` dead-weight throttle, and 14–28d copy-only rewrite before 301.
 - `kb_get("seo.ops.tiered_links_pr_and_entity_defense")` — 4-column experiment log (`hypothesis | uplift | cost | duration`).
+- `kb_get("seo.ai_search.offpage_topical_map")` — Branded PPC AI-Attribution Leak, 4-pillar anti-silo diagnosis, `71/100` citation-vs-sentiment rule, and tool-free ChatGPT DevTools `/c/` fan-out extraction.
 
