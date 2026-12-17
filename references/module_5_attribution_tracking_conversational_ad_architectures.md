@@ -4,7 +4,7 @@
 
 ### **5.1 Self-Reported AI Attribution Capture**
 
-Because paid conversational AI tiers strip HTTP referrer headers on outbound links, direct analytics underreport AI search traffic.
+Because paid conversational AI tiers strip HTTP referrer headers on outbound links — and GA4/CRM last-click folder attribution can also miss AI-assisted conversions due to cookie opt-outs and the Branded PPC Attribution Leak (users research in AI Overviews/LLMs, then search the brand and convert via homepage or branded PPC; Module 13 §13.1; directional, single-source, `kb_get("seo.core_updates.jan2027_freshness_and_diagnostics")`) — direct analytics can materially underreport AI search contribution. Pair section-level CRM/call tracking with both the mandatory self-reported field below and **Branded Search Volume (`navQueries`)** monitoring in GSC.
 
 * **Mandatory Intake Form Field:** Implement an open-text or dropdown discovery field across all quotation, contact, and audit forms:
 
@@ -176,7 +176,7 @@ The operationally sound alternative is **topic-cluster visibility tracking**:
 
 #### 5.10.2 Commercial Progression Attribution & Zero-Click Macro Context
 
-- **Commercial Progression Attribution (`Attribute / Service Page` Granularity — Videos 01 & 06):** Track GSC clicks, impressions, qualified CTA clicks, and CRM conversions **per individual commercial service/attribute page**, never blended into sitewide or TOFU blog vanity totals. Evaluate every optimization on whether revenue-bearing service pages progressed commercially ([`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md) Module 3 §3.2).
+- **Commercial Progression Attribution (`Attribute / Service Page` Granularity — Videos 01 & 06; `kb_get("seo.core_updates.jan2027_freshness_and_diagnostics")`):** Track GSC clicks, impressions, qualified CTA clicks, and section-level CRM/call conversions **per individual commercial service/attribute page**, never blended into sitewide or TOFU blog vanity totals. Because GA4/last-click folder mapping drops credit under cookie opt-outs, stripped LLM referrers, and the Branded PPC Attribution Leak (Module 13), always pair folder-level CRM/call tracking with the mandatory `"How did you find us?"` form field (§5.1) and **Branded Search Volume (`navQueries`)** trend monitoring. Evaluate every optimization on whether revenue-bearing service pages progressed commercially ([`kirby-source-context-topical-architect`](../../kirby-source-context-topical-architect/SKILL.md) Module 3 §3.2).
 - **2026 Zero-Click Macro Context (`SparkToro`, directional, single-source — non-target reference):** Contextualize raw session declines against SparkToro's reported benchmark shift from `~60%` (2024) to `~68%` (2026) US zero-click Google searches as ChatGPT and answer engines absorb informational queries; treat this purely as macro interpretation context alongside share-of-citation and branded progression metrics, not as a prompt-level CTR target.
 
 ---
